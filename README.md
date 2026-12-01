@@ -68,7 +68,7 @@ See the full walkthrough in [How to get the transcript of a Vimeo video](https:/
 - Supported domains: `vimeo.com`, `www.vimeo.com`, and `player.vimeo.com` video pages only.
 - Does **not** bypass access controls, passwords, paywalls, or DRM.
 - Intended only for videos you have legitimate access to and the right to save. You are responsible for complying with copyright law, Vimeo's Terms of Service, and the video owner's permissions.
-- Operated by **Ginyo Technologies Limited**. Vimeo Downloader is an independent tool and is not affiliated with, endorsed by, or connected to Vimeo, Inc.
+- Operated by **Ginyo Technology Limited**. Vimeo Downloader is an independent tool and is not affiliated with, endorsed by, or connected to Vimeo, Inc.
 
 ---
 
